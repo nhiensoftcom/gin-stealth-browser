@@ -161,14 +161,6 @@ gin-stealth-browser/
 
 ---
 
-## 🔒 Security
-
-- API keys và secrets **không bao giờ** được commit vào git
-- Luôn dùng `.env` (đã có trong `.gitignore`)
-- Xem `.env.example` để biết các biến cần thiết
-
----
-
 ## 📄 License
 
 MIT © [vuduynhien](https://github.com/nhiensoftcom)
